@@ -1,0 +1,29 @@
+# === WordPress Core ===
+wp-config.php
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/debug.log
+PaxHeaders
+
+# === Database & Backup Files ===
+
+*.bak
+*.gz
+*.zip
+
+# === System & IDE Files ===
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+node_modules/
+vendor/
+
+# === OS & Environment Files ===
+.env
+.env.local
+.env.production
