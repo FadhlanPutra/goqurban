@@ -23,8 +23,8 @@ Sebelum memulai, pastikan sudah terinstal di komputer kamu:
 Clone project ini ke folder `www` (jika pakai Laragon) atau `htdocs` (jika pakai XAMPP):
 
 ```bash
-git clone https://github.com/FadhlanPutra/GoQurban.git
-cd GoQurban
+git clone https://github.com/FadhlanPutra/goqurban.git
+cd goqurban
 ```
 
 ---
